@@ -6,6 +6,23 @@
 
 [[dev.anca.study]]
 
+Next:
+* Together with Bianca: make a short analysis of each of the dashboard applications:
+  * actually use the dashboard for some short time, add tiles, etc
+  * what features you believe are useful
+  * what seems to be missing / what you would like implemented
+  * what is annoying
+  * --> this goes into the report
+* Develop a basic unified model for items that can be displayed to the user / that are presented by the dashboard, e.g.
+  * email message
+  * news feed item
+  * calendar entry
+  * task
+  * RSS feed item
+  * forum entry (e.g. from moodle)
+  * assignment (from moodle)
+* this model would be used by the dashboard to display all these items in a unified / common manner
+
 ### Meeting Anca 30.10.15
 
 * check similar applications to the one we intend to develop
