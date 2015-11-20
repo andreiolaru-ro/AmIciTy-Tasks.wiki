@@ -11,12 +11,12 @@ Web syndication
 
 Algorithms:
   - EdgeRank, Facebook’s original News Feed ranking system
-  - EdgeRank had three primary pieces:
-  - Affinity — i.e., how close is the relationship between the user and the content/source?
-  - Weight — i.e., what type of action was taken on the content?
-  - Decay — i.e., how recent/current is the content?
-  - Facebook is attempting to measure how close each user is to friends and Pages, but that measurement isn’t just based on personal interactions.
-  - “For example, if we show an update to 100 users, but only a couple of them interact with it, we may not show it in your News Feed. But if a lot of people are interacting with it, we might decide to show it to you, too.”
+    - EdgeRank had three primary pieces:
+      - Affinity — i.e., how close is the relationship between the user and the content/source?
+      - Weight — i.e., what type of action was taken on the content?
+      - Decay — i.e., how recent/current is the content?
+    - Facebook is attempting to measure how close each user is to friends and Pages, but that measurement isn’t just based on personal interactions.
+    - “For example, if we show an update to 100 users, but only a couple of them interact with it, we may not show it in your News Feed. But if a lot of people are interacting with it, we might decide to show it to you, too.”
 
   - Also relationship settings
   - Hide Post / Spam Reporting
