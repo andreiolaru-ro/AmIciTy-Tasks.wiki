@@ -2,6 +2,10 @@
 
 ## Meetings
 
+### Meeting Anca 20.11.15
+
+[[study]]
+
 ### Meeting Anca 30.10.15
 
 * check similar applications to the one we intend to develop
