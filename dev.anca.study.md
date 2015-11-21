@@ -31,17 +31,17 @@ Mail :
   - Common Words in body/subject
 
 
-http://stackoverflow.com/questions/14683690/machine-learning-email-prioritization-python!!!!!!
+http://stackoverflow.com/questions/14683690/machine-learning-email-prioritization-python
 
-http://searchenginewatch.com/sew/news/2050608/gmail-priority-inbox-google-applies-algorithm-email!!!
+http://searchenginewatch.com/sew/news/2050608/gmail-priority-inbox-google-applies-algorithm-email
 
 nice to read: https://www.safaribooksonline.com/library/view/machine-learning-for/9781449330514/ch04.html
 
-http://static.googleusercontent.com/media/research.google.com/ro//pubs/archive/36955.pdf !!
+http://static.googleusercontent.com/media/research.google.com/ro//pubs/archive/36955.pdf
 
 http://www.diva-portal.org/smash/get/diva2:830661/FULLTEXT01.pdf
 
-http://www.ijcscn.com/Documents/Volumes/vol1issue3/ijcscn2011010302.pdf!!
+http://www.ijcscn.com/Documents/Volumes/vol1issue3/ijcscn2011010302.pdf
 
 http://www.lextek.com/manuals/onix/ranking.html
 
