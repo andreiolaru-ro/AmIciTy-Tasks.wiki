@@ -7,7 +7,7 @@
 [[dev.anca.study]]
 
 Next:
-* Together with Bianca: make a short analysis of each of the dashboard applications:
+* Together with **@Bianca**: make a short analysis of each of the dashboard applications (in [[dev.anca.study]], Section Alternatives to iGoogle, or similar applications):
   * actually use the dashboard for some short time, add tiles, etc
   * what features you believe are useful
   * what seems to be missing / what you would like implemented
